@@ -117,3 +117,22 @@ header {
     top: 15px;
     right: 15px;
 }
+/* --- DISEÑO RESPONSIVO (PARA CELULARES) --- */
+@media (max-width: 768px) {
+    /* Hacemos que el cómic pase de 2 columnas a 1 sola columna */
+    .comic-container {
+        grid-template-columns: 1fr; 
+        padding: 1rem; /* Reducimos un poco el margen interior */
+    }
+
+    /* Le damos más espacio a los globos de texto para que no se aplasten */
+    .speech-bubble {
+        max-width: 85%; 
+        font-size: 0.95rem; 
+    }
+
+    /* Ajustamos la altura de las viñetas anchas para que se vean bien en celular */
+    .panel-3, .panel-6 {
+        min-height: 150px;
+    }
+}
